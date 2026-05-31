@@ -78,7 +78,7 @@ WebSocketAuthInterceptor → validates token on WS connect
 
 ---
 
-## Why These Technology Choices (Interview Ready)
+## Why These Technology Choices
 
 ### Why Spring Boot over Node.js for WebSockets?
 - **Type safety** — Java's strong typing prevents runtime errors
