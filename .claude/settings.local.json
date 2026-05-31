@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose *)",
+      "Bash(xargs ls -la)",
+      "Bash(curl -s http://localhost:8080/actuator/health)",
+      "Bash(curl *)",
+      "Bash(docker exec *)",
+      "Bash(docker stop *)",
+      "Bash(docker rm *)",
+      "Bash(kill %1)",
+      "Bash(grep -v \"^--$\")"
+    ]
+  }
+}

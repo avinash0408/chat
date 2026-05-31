@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: chat
+
+  mongodb:
+    uri: ${SPRING_MONGODB_URI:mongodb://localhost:27017/chatdb}
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: mySecretChatApplicationKeyForJWTSigning2024
+    expiration: 86400000
