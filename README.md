@@ -4,7 +4,7 @@ A production-grade, real-time messaging application built with Java Spring Boot,
 
 ## Demo
 
-https://github.com/yourusername/chat/raw/main/demo.mov
+https://github.com/avinash0408/chat/raw/main/demo.mov
 
 ---
 
